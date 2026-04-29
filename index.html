@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T3RRAIN — Journey Through Earth's Extremes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@200;300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">T3RRAIN</div>
+    <div class="nav__phases">
+      <button class="nav__phase-dot active" data-phase="0" aria-label="Frozen Sentinels"></button>
+      <button class="nav__phase-dot" data-phase="1" aria-label="Emerald Canopy"></button>
+      <button class="nav__phase-dot" data-phase="2" aria-label="Gilded Sands"></button>
+      <button class="nav__phase-dot" data-phase="3" aria-label="Rugged Edge"></button>
+    </div>
+    <div class="nav__progress">
+      <div class="nav__progress-bar" id="progressBar"></div>
+    </div>
+  </nav>
+
+  <!-- Phase Label -->
+  <div class="phase-label" id="phaseLabel">
+    <span class="phase-label__number" id="phaseLabelNum">01</span>
+    <span class="phase-label__divider"></span>
+    <span class="phase-label__name" id="phaseLabelName">The Frozen Sentinels</span>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator" id="scrollIndicator">
+    <div class="scroll-indicator__wheel"></div>
+    <span>Scroll to explore</span>
+  </div>
+
+  <!-- Main Journey -->
+  <main class="journey" id="journey">
+
+    <!-- Phase 1: The Frozen Sentinels -->
+    <section class="phase phase--1 active" id="phase-0" data-phase="0">
+      <div class="phase__bg">
+        <div class="phase__canvas" id="canvas-0"></div>
+        <div class="phase__particles" id="particles-0"></div>
+        <div class="phase__gradient"></div>
+      </div>
+
+      <div class="phase__mountains">
+        <div class="mountain mountain--back"></div>
+        <div class="mountain mountain--mid"></div>
+        <div class="mountain mountain--front"></div>
+        <div class="glacier"></div>
+        <div class="snow-layer"></div>
+      </div>
+
+      <div class="phase__content">
+        <div class="phase__eyebrow">
+          <span class="phase__number">01</span>
+          <span class="phase__tag">The Frozen Sentinels</span>
+        </div>
+        <h1 class="phase__headline">
+          <span class="word" style="--i:0">Rise</span>
+          <span class="word" style="--i:1">Above</span>
+          <span class="word" style="--i:2">the</span>
+          <br />
+          <span class="word accent" style="--i:3">Crystalline</span>
+          <span class="word" style="--i:4">Peaks</span>
+        </h1>
+        <p class="phase__body">
+          Where winter never ends. Experience the silent grandeur<br />
+          of the high altitudes—eternal, cold, and monumental.
+        </p>
+        <div class="phase__stat-row">
+          <div class="phase__stat">
+            <span class="phase__stat-value">8,849m</span>
+            <span class="phase__stat-label">Peak Altitude</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">−40°C</span>
+            <span class="phase__stat-label">Summit Temp</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">∞</span>
+            <span class="phase__stat-label">Years of Ice</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase__3d-layer">
+        <div class="crystal crystal--1"></div>
+        <div class="crystal crystal--2"></div>
+        <div class="crystal crystal--3"></div>
+      </div>
+    </section>
+
+    <!-- Phase 2: The Emerald Canopy -->
+    <section class="phase phase--2" id="phase-1" data-phase="1">
+      <div class="phase__bg">
+        <div class="phase__canvas" id="canvas-1"></div>
+        <div class="phase__particles" id="particles-1"></div>
+        <div class="phase__gradient"></div>
+      </div>
+
+      <div class="phase__forest">
+        <div class="tree-layer tree-layer--far"></div>
+        <div class="tree-layer tree-layer--mid"></div>
+        <div class="tree-layer tree-layer--near"></div>
+        <div class="canopy-fog"></div>
+        <div class="light-rays"></div>
+      </div>
+
+      <div class="phase__content">
+        <div class="phase__eyebrow">
+          <span class="phase__number">02</span>
+          <span class="phase__tag">The Emerald Canopy</span>
+        </div>
+        <h2 class="phase__headline">
+          <span class="word" style="--i:0">Descend</span>
+          <span class="word" style="--i:1">into</span>
+          <br />
+          <span class="word accent" style="--i:2">The Lungs</span>
+          <span class="word" style="--i:3">of Earth</span>
+        </h2>
+        <p class="phase__body">
+          From frozen heights to rolling tides of green—<br />
+          witness the vibrant, rhythmic pulse of the ancient forest.
+        </p>
+        <div class="phase__stat-row">
+          <div class="phase__stat">
+            <span class="phase__stat-value">6M km²</span>
+            <span class="phase__stat-label">Forest Cover</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">28%</span>
+            <span class="phase__stat-label">Global Oxygen</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">10M+</span>
+            <span class="phase__stat-label">Species</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase__3d-layer">
+        <div class="leaf leaf--1"></div>
+        <div class="leaf leaf--2"></div>
+        <div class="leaf leaf--3"></div>
+        <div class="leaf leaf--4"></div>
+      </div>
+    </section>
+
+    <!-- Phase 3: The Gilded Sands -->
+    <section class="phase phase--3" id="phase-2" data-phase="2">
+      <div class="phase__bg">
+        <div class="phase__canvas" id="canvas-2"></div>
+        <div class="phase__particles" id="particles-2"></div>
+        <div class="phase__gradient"></div>
+      </div>
+
+      <div class="phase__dunes">
+        <div class="dune dune--1"></div>
+        <div class="dune dune--2"></div>
+        <div class="dune dune--3"></div>
+        <div class="sand-wind"></div>
+        <div class="sun-glow"></div>
+      </div>
+
+      <div class="phase__content">
+        <div class="phase__eyebrow">
+          <span class="phase__number">03</span>
+          <span class="phase__tag">The Gilded Sands</span>
+        </div>
+        <h2 class="phase__headline">
+          <span class="word" style="--i:0">Lose</span>
+          <span class="word" style="--i:1">Yourself</span>
+          <span class="word" style="--i:2">in</span>
+          <br />
+          <span class="word accent" style="--i:3">Infinite</span>
+          <span class="word" style="--i:4">Geometry</span>
+        </h2>
+        <p class="phase__body">
+          Where the trees meet the tides of sand. Painted<br />
+          by the setting sun—serene, vast, and golden.
+        </p>
+        <div class="phase__stat-row">
+          <div class="phase__stat">
+            <span class="phase__stat-value">9.2M km²</span>
+            <span class="phase__stat-label">Sahara Expanse</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">58°C</span>
+            <span class="phase__stat-label">Peak Heat</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">180m</span>
+            <span class="phase__stat-label">Tallest Dune</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase__3d-layer">
+        <div class="sand-particle sand-particle--1"></div>
+        <div class="sand-particle sand-particle--2"></div>
+        <div class="sand-particle sand-particle--3"></div>
+      </div>
+    </section>
+
+    <!-- Phase 4: The Rugged Edge -->
+    <section class="phase phase--4" id="phase-3" data-phase="3">
+      <div class="phase__bg">
+        <div class="phase__canvas" id="canvas-3"></div>
+        <div class="phase__particles" id="particles-3"></div>
+        <div class="phase__gradient"></div>
+      </div>
+
+      <div class="phase__cliffs">
+        <div class="cliff cliff--left"></div>
+        <div class="cliff cliff--right"></div>
+        <div class="ocean"></div>
+        <div class="ocean-foam"></div>
+        <div class="wave wave--1"></div>
+        <div class="wave wave--2"></div>
+        <div class="wave wave--3"></div>
+        <div class="mist"></div>
+      </div>
+
+      <div class="phase__content">
+        <div class="phase__eyebrow">
+          <span class="phase__number">04</span>
+          <span class="phase__tag">The Rugged Edge</span>
+        </div>
+        <h2 class="phase__headline">
+          <span class="word" style="--i:0">The Journey</span>
+          <br />
+          <span class="word" style="--i:1">Ends</span>
+          <span class="word" style="--i:2">at the</span>
+          <br />
+          <span class="word accent" style="--i:3">Edge of the World</span>
+        </h2>
+        <p class="phase__body">
+          Stand atop ancient sea cliffs and feel the raw power<br />
+          of the Atlantic's embrace—powerful, dramatic, cinematic.
+        </p>
+        <div class="phase__stat-row">
+          <div class="phase__stat">
+            <span class="phase__stat-value">702m</span>
+            <span class="phase__stat-label">Cliff Height</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">100M yrs</span>
+            <span class="phase__stat-label">Rock Age</span>
+          </div>
+          <div class="phase__stat">
+            <span class="phase__stat-value">Force 12</span>
+            <span class="phase__stat-label">Atlantic Gale</span>
+          </div>
+        </div>
+        <div class="phase__cta-row">
+          <button class="cta cta--primary">Begin Your Journey</button>
+          <button class="cta cta--ghost">Learn More</button>
+        </div>
+      </div>
+
+      <div class="phase__3d-layer">
+        <div class="spray spray--1"></div>
+        <div class="spray spray--2"></div>
+        <div class="spray spray--3"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Transition Overlay -->
+  <div class="transition-overlay" id="transitionOverlay"></div>
+
+  <!-- Phase Transition Wipe -->
+  <div class="wipe" id="wipe"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
