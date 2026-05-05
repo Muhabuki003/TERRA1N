@@ -1298,3 +1298,29 @@ body.loading .phase__content {
   pointer-events: none;
   z-index: 1;
 }
+
+/* ---------- Scroll-driven video background ---------- */
+.scroll-video {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.scroll-video__el {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.05);
+}
+.scroll-video__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.55) 70%, rgba(0,0,0,0.75) 100%);
+  mix-blend-mode: multiply;
+}
+.journey { position: relative; z-index: 1; }
+.phase__bg { mix-blend-mode: screen; opacity: 0.55; }
