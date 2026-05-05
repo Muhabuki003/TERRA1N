@@ -22,6 +22,39 @@
   const phaseLabelName = document.getElementById('phaseLabelName');
   const scrollIndicator = document.getElementById('scrollIndicator');
   const wipe = document.getElementById('wipe');
+  const scrollVideo = document.getElementById('scrollVideo');
+
+  // ─── Scroll-driven video ──────────────────────────────────
+  let videoTargetTime = 0;
+  let videoCurrentTime = 0;
+  let videoReady = false;
+
+  if (scrollVideo) {
+    scrollVideo.addEventListener('loadedmetadata', () => {
+      videoReady = true;
+      scrollVideo.pause();
+      scrollVideo.currentTime = 0;
+    });
+    scrollVideo.addEventListener('canplay', () => { videoReady = true; });
+    // Some browsers need a play() then pause() to allow seeking
+    scrollVideo.play().then(() => scrollVideo.pause()).catch(() => {});
+  }
+
+  function setVideoProgress(ratio) {
+    if (!scrollVideo) return;
+    const dur = scrollVideo.duration;
+    if (!dur || isNaN(dur)) return;
+    videoTargetTime = Math.max(0, Math.min(dur - 0.05, ratio * dur));
+  }
+
+  function tickVideo() {
+    if (scrollVideo && videoReady && scrollVideo.duration) {
+      videoCurrentTime += (videoTargetTime - videoCurrentTime) * 0.12;
+      try { scrollVideo.currentTime = videoCurrentTime; } catch (_) {}
+    }
+    requestAnimationFrame(tickVideo);
+  }
+  requestAnimationFrame(tickVideo);
 
   const phaseData = [
     { num: '01', name: 'The Frozen Sentinels',   wipeColor: '#0a1628' },
@@ -90,6 +123,7 @@
   // ─── Progress Bar ─────────────────────────────────────────
   function updateProgress(ratio) {
     progressBar.style.width = (ratio * 100) + '%';
+    setVideoProgress(ratio);
   }
 
   // ─── Nav Dots ─────────────────────────────────────────────
